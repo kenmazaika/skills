@@ -1,6 +1,6 @@
 # Skills
 
-Two agent skills I use daily, extracted so they can be read, forked, and linked to — instead of pasted
+Three agent skills I use daily, extracted so they can be read, forked, and linked to — instead of pasted
 into a blog post.
 
 - **[personal-strategist](skills/personal-strategist/)** — a daily strategic loop over your own project
@@ -21,7 +21,7 @@ and it is enforced by CI: no host paths, no names, no product names under `skill
 
 ## Set up for Orbit, portable without it
 
-Both skills publish through an adapter:
+All three skills publish through an adapter:
 
 - `orbit` — publish a note as an object, verify by read-back (the default in production use).
 - `file` — write markdown into a directory. No platform required.
@@ -39,7 +39,9 @@ skills/research-engine/scripts/research-engine status
 ```
 
 Each skill's `SKILL.md` carries the procedure; `references/` carries the long contracts
-(the rubric, the stage briefs, the editorial anchors).
+(the rubric, the stage briefs, the editorial anchors). The same layout applies to `personal-strategist`
+and `quick-wins` (each has `config.example.yaml`; only `research-engine` ships a `scripts/` entry point
+today).
 
 ## Layout
 
